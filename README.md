@@ -7,6 +7,22 @@ This assignment evaluates your ability to:
 - write focused tests to reproduce a bug,
 - implement a minimal, reviewable fix.
 
+## Run Tests Locally
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python -m pytest -v
+```
+
+## Run Tests With Docker
+
+```bash
+docker build -t ai-experts-assignment-3 .
+docker run --rm ai-experts-assignment-3
+```
+
 ## What you will do
 
 ### 1) Dockerfile (required)
